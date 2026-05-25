@@ -1,0 +1,66 @@
+body {
+    background: #000428;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #920000, #000000);  
+    background: linear-gradient(to right, #920000, #000000); 
+    min-height: 100vh;
+}
+header {
+    margin: 20px 0;
+}
+.contenido {
+    padding: 10px; /* Reducido para pantallas móviles */
+}
+.contenido-principal {
+    background-color: rgb(230, 229, 229);
+    padding: 15px; /* Más compacto en móviles */
+    border-radius: 20px;
+}
+.presupuesto p{
+    margin-bottom: 0;
+    font-weight: bold;
+}
+.presupuesto p span {
+    font-weight: normal;
+}
+#gastos {
+    margin-bottom: 30px;
+}
+h1{
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    color: white;
+    font-size: 2rem; /* Tamaño relativo */
+}
+h2 {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 500;
+    color:#004e92;
+    font-size: 20px;
+    margin-bottom:20px;
+}
+
+/* --- Ajustes de Flexbox para la lista de gastos en pantallas muy pequeñas --- */
+.list-group-item {
+    flex-wrap: wrap; /* Permite que el botón baje si no hay espacio */
+    gap: 10px;
+}
+
+/* --- Media Query para pantallas medianas o más grandes (Tablets y Laptops) --- */
+@media (min-width: 768px) {
+    header {
+        margin: 40px 0;
+    }
+    .contenido {
+        padding: 20px;
+    }
+    .contenido-principal {
+        padding: 30px;
+    }
+    h1 {
+        font-size: 2.5rem;
+    }
+    h2 {
+        font-size: 22px;
+        margin-bottom: 30px;
+    }
+}
